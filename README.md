@@ -10,12 +10,11 @@ TASKCORE is a simple command-line application designed to help users organize an
 
 
 
-![TASKCORE Main Menu]\(taskcore_screenshots/taskcore_main_menu.png)\
-\
-![Completing Tasks]\(taskcore_screenshots/task_core_complete_task.png)\
-\
-![Task List]\(taskcore_screenshots/taskcore_view_tasks.png)\
+![TASKCORE Main Menu](taskcore_screenshots/taskcore_main_menu.png)
 
+![Completing Tasks](taskcore_screenshots/task_core_complete_task.png)
+
+![Task List](taskcore_screenshots/taskcore_view_tasks.png)
 
 
 
