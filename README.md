@@ -40,10 +40,12 @@ TASKCORE/
 ├── main.cpp
 ├── README.md
 ├── .gitignore
-└── screenshots/
-    ├── main-menu.png
-    ├── add-task.png
-    └── task-list.png
+└── taskcore_screenshots/
+    ├── task_core_complete_task.png
+    ├── taskcore_ending_screen.png
+    ├── taskcore_main_menu.png
+    └── taskcore_view_tasks.png
+    
 ```
 
 ## How to Run
