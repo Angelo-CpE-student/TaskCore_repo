@@ -38,7 +38,6 @@ TASKCORE is a simple command-line application designed to help users organize an
 ```
 TASKCORE/
 ├── main.cpp
-├── to_do.txt
 ├── README.md
 ├── .gitignore
 └── screenshots/
@@ -76,6 +75,3 @@ This project was developed to practice and apply fundamental C++ programming con
 
 TASKCORE is a personal beginner project developed to strengthen my understanding of C++ and explore the development of interactive terminal applications.
 
-## Author
-
-**Noriel Angelo B. Beldad**
