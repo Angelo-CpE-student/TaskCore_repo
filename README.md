@@ -8,7 +8,7 @@ Preview
 
 ![TASKCORE Main Menu](taskcore_screenshots/taskcore_main_menu.png)
 
-![Completing Tasks](taskcore_screenshots/taskcore_complete_task.png)
+![Completing Tasks](taskcore_screenshots/task_core_complete_task.png)
 
 ![Task List](taskcore_screenshots/taskcore_view_tasks.png)
 
