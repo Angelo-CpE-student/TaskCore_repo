@@ -1,83 +1,82 @@
-TASKCORE
+# TASKCORE
 
-A terminal-based task management application built with C++.
+**A terminal-based task management application built with C++.**
+
+
 
 TASKCORE is a simple command-line application designed to help users organize and manage their daily tasks through an interactive and colorful terminal interface.
 
-Preview
-
-![TASKCORE Main Menu](taskcore_screenshots/taskcore_main_menu.png)
-
-![Completing Tasks](taskcore_screenshots/task_core_complete_task.png)
-
-![Task List](taskcore_screenshots/taskcore_view_tasks.png)
+## Preview
 
 
-Features
 
-Add Tasks – Register multiple tasks in one session.
+![TASKCORE Main Menu]\(taskcore_screenshots/taskcore_main_menu.png)\
+\
+![Completing Tasks]\(taskcore_screenshots/task_core_complete_task.png)\
+\
+![Task List]\(taskcore_screenshots/taskcore_view_tasks.png)\
 
-View Tasks – Display all registered tasks.
 
-Remove Tasks – Remove completed tasks from the list.
 
-Persistent Storage – Save and retrieve tasks using file handling.
 
-Input Validation – Handle invalid user inputs.
+## Features
 
-Interactive Interface – Navigate through a menu-driven terminal interface.
+- **Add Tasks** – Register multiple tasks in one session.
+- **View Tasks** – Display all registered tasks.
+- **Remove Tasks** – Remove tasks from the list.
+- **Persistent Storage** – Save and retrieve tasks using file handling.
+- **Input Validation** – Handle invalid user inputs.
+- **Interactive Interface** – Navigate through a menu-driven terminal interface.
 
-Built With
+## Built With
 
-C++ – Core programming language.
+- **C++** – Core programming language.
+- **STL** – Uses `vector` for dynamic task storage.
+- **File Handling** – Uses `fstream` to store task records.
+- **Windows Console API** – Supports console-specific functionality.
 
-STL – Uses vector for dynamic task storage.
-
-File Handling – Uses fstream to store task records.
-
-Windows Console API – Supports console-specific functionality.
-
-Project Structure
-
+## Project Structure
+```
 TASKCORE/
-│
 ├── main.cpp
 ├── to_do.txt
 ├── README.md
-└── .gitignore
+├── .gitignore
+└── screenshots/
+    ├── main-menu.png
+    ├── add-task.png
+    └── task-list.png
+```
 
-How to Run
+## How to Run
 
-Clone or download this repository.
+1. Clone or download this repository.
+2. Open `main.cpp` using a C++ IDE or compiler.
+3. Compile the source code using a compatible C++ compiler.
+4. Run the generated executable.
+5. Make sure `to_do.txt` is accessible from the program's working directory.
 
-Open main.cpp using a C++ IDE or compiler.
+**Note:** TASKCORE currently uses Windows-specific functionality and is designed for Windows environments.
 
-Compile the source code using a compatible C++ compiler.
-
-Run the generated executable.
-
-Make sure to_do.txt is accessible from the program's working directory.
-
-Note: TASKCORE currently uses Windows-specific functionality and is designed for Windows environments.
-
-Learning Objectives
+## Learning Objectives
 
 This project was developed to practice and apply fundamental C++ programming concepts, including:
 
-Functions
+- Functions
+- Conditional statements and switch structures
+- Loops and input validation
+- Vectors
+- File input and output operations
+- Basic application flow and user interface design
 
-Conditional statements and switch structures
+## Project Status
 
-Loops and input validation
+**Version 1.0 — Completed**
 
-Vectors
 
-File input and output operations
 
-Basic application flow and user interface design
+TASKCORE is a personal beginner project developed to strengthen my understanding of C++ and explore the development of interactive terminal applications.
 
-Project Status
+## Author
 
-Version 1.0 — Completed
-
-This is a personal beginner project developed to strengthen my understanding of C++ and explore the development of interactive terminal applications.
+**Noriel Angelo B. Beldad**
