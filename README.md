@@ -1,2 +1,83 @@
-# TaskCore_repo
-A terminal-based task management system using C++
+TASKCORE
+
+A terminal-based task management application built with C++.
+
+TASKCORE is a simple command-line application designed to help users organize and manage their daily tasks through an interactive and colorful terminal interface.
+
+Preview
+
+![TASKCORE Main Menu](taskcore_screenshots/taskcore_main_menu.png)
+
+![Completing Tasks](taskcore_screenshots/taskcore_complete_task.png)
+
+![Task List](taskcore_screenshots/taskcore_view_tasks.png)
+
+
+Features
+
+Add Tasks – Register multiple tasks in one session.
+
+View Tasks – Display all registered tasks.
+
+Remove Tasks – Remove completed tasks from the list.
+
+Persistent Storage – Save and retrieve tasks using file handling.
+
+Input Validation – Handle invalid user inputs.
+
+Interactive Interface – Navigate through a menu-driven terminal interface.
+
+Built With
+
+C++ – Core programming language.
+
+STL – Uses vector for dynamic task storage.
+
+File Handling – Uses fstream to store task records.
+
+Windows Console API – Supports console-specific functionality.
+
+Project Structure
+
+TASKCORE/
+│
+├── main.cpp
+├── to_do.txt
+├── README.md
+└── .gitignore
+
+How to Run
+
+Clone or download this repository.
+
+Open main.cpp using a C++ IDE or compiler.
+
+Compile the source code using a compatible C++ compiler.
+
+Run the generated executable.
+
+Make sure to_do.txt is accessible from the program's working directory.
+
+Note: TASKCORE currently uses Windows-specific functionality and is designed for Windows environments.
+
+Learning Objectives
+
+This project was developed to practice and apply fundamental C++ programming concepts, including:
+
+Functions
+
+Conditional statements and switch structures
+
+Loops and input validation
+
+Vectors
+
+File input and output operations
+
+Basic application flow and user interface design
+
+Project Status
+
+Version 1.0 — Completed
+
+This is a personal beginner project developed to strengthen my understanding of C++ and explore the development of interactive terminal applications.
